@@ -1,4 +1,4 @@
-# Flames — Movie Watchlist & Review Management
+# Flames - Movie Watchlist & Review Management
 
 **Flames** is a personal full-stack web application for organizing movies, managing watchlists, tracking watch history, recording personal ratings and reviews, and visualizing viewing statistics.
 
