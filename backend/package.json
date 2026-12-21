@@ -1,0 +1,21 @@
+{
+  "name": "flames-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express REST API and atomic JSON storage for Flames movie watchlist",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "flames-movie-watchlist": "file:.."
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
